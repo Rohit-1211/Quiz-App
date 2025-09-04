@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 Quiz Master - React Quiz App
 
 A modern, interactive quiz application built with React that fetches questions from the Open Trivia DB API. Test your knowledge across different difficulty levels with a beautiful, responsive interface.
@@ -218,3 +219,6 @@ This project is open source and available under the MIT License.
 ---
 
 **Happy Quizzing! 🎉**
+=======
+# Quiz-App
+>>>>>>> 13c53a63e3e2bb47b3904dad187254f136498bc3
