@@ -1,0 +1,318 @@
+{
+  "easy": [
+    {
+      "id": "easy_1",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What is the capital of France?",
+      "correct_answer": "Paris",
+      "incorrect_answers": ["London", "Berlin", "Madrid"]
+    },
+    {
+      "id": "easy_2",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What is 2 + 2?",
+      "correct_answer": "4",
+      "incorrect_answers": ["3", "5", "6"]
+    },
+    {
+      "id": "easy_3",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What color is the sun?",
+      "correct_answer": "Yellow",
+      "incorrect_answers": ["Blue", "Green", "Red"]
+    },
+    {
+      "id": "easy_4",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "How many days are in a week?",
+      "correct_answer": "7",
+      "incorrect_answers": ["5", "6", "8"]
+    },
+    {
+      "id": "easy_5",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What is the largest planet in our solar system?",
+      "correct_answer": "Jupiter",
+      "incorrect_answers": ["Saturn", "Earth", "Mars"]
+    },
+    {
+      "id": "easy_6",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What is the smallest country in the world?",
+      "correct_answer": "Vatican City",
+      "incorrect_answers": ["Monaco", "Liechtenstein", "San Marino"]
+    },
+    {
+      "id": "easy_7",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What is the currency of Japan?",
+      "correct_answer": "Yen",
+      "incorrect_answers": ["Won", "Dollar", "Euro"]
+    },
+    {
+      "id": "easy_8",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What is the largest ocean on Earth?",
+      "correct_answer": "Pacific Ocean",
+      "incorrect_answers": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]
+    },
+    {
+      "id": "easy_9",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What is the fastest land animal?",
+      "correct_answer": "Cheetah",
+      "incorrect_answers": ["Lion", "Tiger", "Leopard"]
+    },
+    {
+      "id": "easy_10",
+      "category": "General Knowledge",
+      "type": "multiple",
+      "difficulty": "easy",
+      "question": "What is the chemical symbol for water?",
+      "correct_answer": "H2O",
+      "incorrect_answers": ["CO2", "NaCl", "O2"]
+    }
+  ],
+  "medium": [
+    {
+      "id": "medium_1",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the chemical symbol for gold?",
+      "correct_answer": "Au",
+      "incorrect_answers": ["Go", "Gd", "Ag"]
+    },
+    {
+      "id": "medium_2",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the speed of light in vacuum?",
+      "correct_answer": "299,792,458 m/s",
+      "incorrect_answers": ["300,000,000 m/s", "299,000,000 m/s", "301,000,000 m/s"]
+    },
+    {
+      "id": "medium_3",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the largest organ in the human body?",
+      "correct_answer": "Skin",
+      "incorrect_answers": ["Liver", "Lung", "Heart"]
+    },
+    {
+      "id": "medium_4",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the hardest natural substance on Earth?",
+      "correct_answer": "Diamond",
+      "incorrect_answers": ["Quartz", "Topaz", "Ruby"]
+    },
+    {
+      "id": "medium_5",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the smallest unit of matter?",
+      "correct_answer": "Atom",
+      "incorrect_answers": ["Molecule", "Cell", "Electron"]
+    },
+    {
+      "id": "medium_6",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the process by which plants make their own food?",
+      "correct_answer": "Photosynthesis",
+      "incorrect_answers": ["Respiration", "Digestion", "Fermentation"]
+    },
+    {
+      "id": "medium_7",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the pH of pure water?",
+      "correct_answer": "7",
+      "incorrect_answers": ["6", "8", "5"]
+    },
+    {
+      "id": "medium_8",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the largest bone in the human body?",
+      "correct_answer": "Femur",
+      "incorrect_answers": ["Tibia", "Humerus", "Radius"]
+    },
+    {
+      "id": "medium_9",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the study of fossils called?",
+      "correct_answer": "Paleontology",
+      "incorrect_answers": ["Archaeology", "Geology", "Anthropology"]
+    },
+    {
+      "id": "medium_10",
+      "category": "Science",
+      "type": "multiple",
+      "difficulty": "medium",
+      "question": "What is the chemical symbol for silver?",
+      "correct_answer": "Ag",
+      "incorrect_answers": ["Si", "Au", "Al"]
+    }
+  ],
+  "hard": [
+    {
+      "id": "hard_1",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is the Heisenberg Uncertainty Principle?",
+      "correct_answer": "You cannot simultaneously know the exact position and momentum of a particle",
+      "incorrect_answers": [
+        "Energy cannot be created or destroyed",
+        "Light behaves as both wave and particle",
+        "Time dilation occurs at high speeds"
+      ]
+    },
+    {
+      "id": "hard_2",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is the Schwarzschild radius?",
+      "correct_answer": "The radius at which a mass becomes a black hole",
+      "incorrect_answers": [
+        "The radius of the event horizon",
+        "The distance light travels in one second",
+        "The radius of a neutron star"
+      ]
+    },
+    {
+      "id": "hard_3",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is quantum entanglement?",
+      "correct_answer": "When particles become connected and share properties instantaneously",
+      "incorrect_answers": [
+        "When particles collide and merge",
+        "When particles orbit each other",
+        "When particles have the same charge"
+      ]
+    },
+    {
+      "id": "hard_4",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is the Riemann Hypothesis?",
+      "correct_answer": "A conjecture about the distribution of prime numbers",
+      "incorrect_answers": [
+        "A theorem about calculus",
+        "A law about thermodynamics",
+        "A principle about relativity"
+      ]
+    },
+    {
+      "id": "hard_5",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is dark matter?",
+      "correct_answer": "Matter that does not emit or interact with electromagnetic radiation",
+      "incorrect_answers": [
+        "Matter that is completely invisible",
+        "Matter that exists in another dimension",
+        "Matter that moves faster than light"
+      ]
+    },
+    {
+      "id": "hard_6",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is the Chandrasekhar limit?",
+      "correct_answer": "The maximum mass of a stable white dwarf star",
+      "incorrect_answers": [
+        "The minimum mass for nuclear fusion",
+        "The maximum speed of light",
+        "The minimum temperature for superconductivity"
+      ]
+    },
+    {
+      "id": "hard_7",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is the Higgs boson?",
+      "correct_answer": "A particle that gives other particles mass",
+      "incorrect_answers": [
+        "A particle that carries the strong force",
+        "A particle that mediates electromagnetic interactions",
+        "A particle that causes radioactive decay"
+      ]
+    },
+    {
+      "id": "hard_8",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is the Drake equation?",
+      "correct_answer": "An equation estimating the number of intelligent civilizations in our galaxy",
+      "incorrect_answers": [
+        "An equation describing the expansion of the universe",
+        "An equation for calculating black hole entropy",
+        "An equation for quantum field theory"
+      ]
+    },
+    {
+      "id": "hard_9",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is the anthropic principle?",
+      "correct_answer": "The universe must be compatible with the existence of observers",
+      "incorrect_answers": [
+        "The principle that humans are the center of the universe",
+        "The principle that consciousness creates reality",
+        "The principle that time is an illusion"
+      ]
+    },
+    {
+      "id": "hard_10",
+      "category": "Advanced Science",
+      "type": "multiple",
+      "difficulty": "hard",
+      "question": "What is the holographic principle?",
+      "correct_answer": "The information in a volume of space can be encoded on its boundary",
+      "incorrect_answers": [
+        "The principle that the universe is a hologram",
+        "The principle that reality is an illusion",
+        "The principle that space and time are emergent"
+      ]
+    }
+  ]
+}
